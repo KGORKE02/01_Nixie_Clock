@@ -1,7 +1,7 @@
 #include "WiFiManager.h"
 
 void WiFiManager::begin() {
-    // TBD
+    WiFi.waitForConnectResult();
 }
 
 void WiFiManager::update() {
