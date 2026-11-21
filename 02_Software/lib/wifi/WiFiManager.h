@@ -14,4 +14,4 @@ class WiFiManager{
     private:
         WiFiState   _wifi_state     =   WiFiState::IDLE;    // Connection state
         uint32_t    _state_Since    =   0;                  // System timer
-}
+};
