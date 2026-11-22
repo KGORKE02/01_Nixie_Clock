@@ -1,3 +1,3 @@
 #pragma once
 
-enum class WiFiState {IDLE, CONNECTING, CONNECTED, WAIT_RETRY};
+enum class WiFiState {CONNECTED, CONNECTING, WAIT_RETRY};
