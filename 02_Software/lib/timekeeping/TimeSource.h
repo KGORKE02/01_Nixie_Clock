@@ -8,5 +8,5 @@ class TimeSource {
 
         virtual bool begin() = 0;          
         virtual bool isValid() const = 0;
-        virtual bool getTime(tm& out) = 0;
+        virtual bool getTime(tm& out) const = 0;
 };
